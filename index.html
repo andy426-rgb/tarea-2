@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Tech | Componentes de Computadora & Ensamble de PC Premium</title>
+  <meta name="description" content="Encuentra hardware y componentes de PC de alta gama en Nexus Tech. Utiliza nuestro asistente interactivo para armar tu computadora de ensueño con validación de compatibilidad.">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOAST CONTAINER FOR NOTIFICATIONS -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- --- HEADER & NAVIGATION --- -->
+  <header id="main-header">
+    <div class="container">
+      <a href="#" class="logo" id="header-logo">
+        <i class="fas fa-microchip gradient-text-cyan"></i>
+        <span>NEXUS<span class="gradient-text-purple">TECH</span></span>
+      </a>
+
+      <!-- Search Bar -->
+      <div class="search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" id="search-input" placeholder="Buscar tarjetas gráficas, procesadores, memoria RAM...">
+      </div>
+
+      <!-- Navigation Links -->
+      <nav id="nav-menu">
+        <a href="#catalog" class="nav-link active" id="nav-link-catalog">Catálogo</a>
+        <a href="#pc-builder" class="nav-link" id="nav-link-builder">Armar PC</a>
+        <a href="#about" class="nav-link" id="nav-link-about">Nosotros</a>
+      </nav>
+
+      <!-- Header Action Buttons -->
+      <div class="header-actions">
+        <button class="btn-icon" id="cart-toggle-btn" aria-label="Abrir Carrito">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" id="cart-counter">0</span>
+        </button>
+        <button class="btn btn-primary" id="header-builder-btn">
+          <i class="fas fa-tools"></i> <span class="hide-mobile">PC Builder</span>
+        </button>
+        <button class="btn-icon menu-toggle" id="mobile-menu-toggle" aria-label="Abrir Menú">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- MAIN CONTENT --- -->
+  <main>
+    
+    <!-- --- HERO SECTION --- -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge badge-cyan" style="margin-bottom: 16px;">
+            <i class="fas fa-bolt"></i> Nueva Generación RTX & Ryzen Disponibles
+          </div>
+          <h1>Equipa tu Máquina al <br><span class="gradient-text-cyan">Máximo Nivel</span></h1>
+          <p>La tienda definitiva para entusiastas del hardware y gamers exigentes. Consigue componentes de alta gama y asegura la compatibilidad perfecta de tu próximo setup.</p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary"><i class="fas fa-shopping-bag"></i> Explorar Catálogo</a>
+            <a href="#pc-builder" class="btn btn-secondary"><i class="fas fa-laptop-code"></i> Armar mi PC</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3>24h</h3>
+              <p>Envío Express</p>
+            </div>
+            <div class="stat-item">
+              <h3>100%</h3>
+              <p>Garantía de Origen</p>
+            </div>
+            <div class="stat-item">
+              <h3>45k+</h3>
+              <p>PCs Armadas</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-circle-glow"></div>
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <span class="badge badge-purple">Destacado</span>
+              <span style="color: var(--text-dim);"><i class="far fa-heart"></i></span>
+            </div>
+            <div class="hero-card-body">
+              <!-- Render custom beautiful SVG GPU representing RTX 5090 -->
+              <svg class="gpu-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="20" width="180" height="80" rx="8" fill="#181a28" stroke="url(#cyan-grad)" stroke-width="2"/>
+                <!-- Cooler fans -->
+                <circle class="gpu-fan" cx="60" cy="60" r="24" fill="#0c0d15" stroke="url(#purple-grad)" stroke-width="1.5"/>
+                <circle class="gpu-fan-2" cx="140" cy="60" r="24" fill="#0c0d15" stroke="url(#cyan-grad)" stroke-width="1.5"/>
+                <!-- Fan details -->
+                <line class="gpu-fan" x1="60" y1="40" x2="60" y2="80" stroke="var(--text-muted)" stroke-width="2"/>
+                <line class="gpu-fan" x1="40" y1="60" x2="80" y2="60" stroke="var(--text-muted)" stroke-width="2"/>
+                <line class="gpu-fan-2" x1="140" y1="40" x2="140" y2="80" stroke="var(--text-muted)" stroke-width="2"/>
+                <line class="gpu-fan-2" x1="120" y1="60" x2="160" y2="60" stroke="var(--text-muted)" stroke-width="2"/>
+                <!-- Grid detail -->
+                <rect x="92" y="35" width="16" height="50" rx="2" fill="#0f111a" opacity="0.8"/>
+                <!-- LED Strip -->
+                <path d="M 15 25 L 185 25" stroke="var(--accent-cyan)" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+                <!-- Gradients -->
+                <defs>
+                  <linearGradient id="cyan-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00f0ff" />
+                    <stop offset="100%" stop-color="#0072ff" />
+                  </linearGradient>
+                  <linearGradient id="purple-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ab20fd" />
+                    <stop offset="100%" stop-color="#ff007f" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="hero-card-footer">
+              <span class="hero-card-title">GeForce RTX 5090 Xtreme</span>
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <span class="hero-card-price">$2,499.00</span>
+                <span style="color: var(--accent-cyan); font-size: 0.9rem;"><i class="fas fa-star"></i> 5.0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- PC BUILDER INTERACTIVE SECTION --- -->
+    <section class="container pc-builder" id="pc-builder">
+      <div class="section-header">
+        <h2>Asistente de Compatibilidad <span class="gradient-text-purple">PC Builder</span></h2>
+        <p>Configura los componentes de tu computadora paso a paso. Nuestro sistema comprobará de manera inteligente que no haya conflictos de energía o de socket.</p>
+      </div>
+
+      <div class="builder-layout">
+        <!-- Steps of configuration -->
+        <div class="builder-steps">
+          <!-- CPU Step -->
+          <div class="builder-step" id="step-cpu" data-category="Procesadores">
+            <div class="step-num">1</div>
+            <div class="step-info">
+              <div class="step-title">Procesador (CPU)</div>
+              <div class="step-selected-item empty" id="selected-cpu-name">Sin seleccionar</div>
+            </div>
+            <div class="step-price" id="selected-cpu-price">$0.00</div>
+            <div class="step-actions">
+              <button class="btn-step-action btn-step-select" onclick="openBuilderSelection('Procesadores')">Seleccionar</button>
+              <button class="btn-step-action btn-step-remove" onclick="removeBuilderItem('Procesadores')" style="display: none;">Quitar</button>
+            </div>
+          </div>
+
+          <!-- Motherboard Step -->
+          <div class="builder-step" id="step-motherboard" data-category="Tarjetas Madre">
+            <div class="step-num">2</div>
+            <div class="step-info">
+              <div class="step-title">Placa Madre (Motherboard)</div>
+              <div class="step-selected-item empty" id="selected-motherboard-name">Sin seleccionar</div>
+            </div>
+            <div class="step-price" id="selected-motherboard-price">$0.00</div>
+            <div class="step-actions">
+              <button class="btn-step-action btn-step-select" onclick="openBuilderSelection('Tarjetas Madre')">Seleccionar</button>
+              <button class="btn-step-action btn-step-remove" onclick="removeBuilderItem('Tarjetas Madre')" style="display: none;">Quitar</button>
+            </div>
+          </div>
+
+          <!-- GPU Step -->
+          <div class="builder-step" id="step-gpu" data-category="Tarjetas de Video">
+            <div class="step-num">3</div>
+            <div class="step-info">
+              <div class="step-title">Tarjeta Gráfica (GPU)</div>
+              <div class="step-selected-item empty" id="selected-gpu-name">Sin seleccionar (Opcional si el CPU tiene integrados)</div>
+            </div>
+            <div class="step-price" id="selected-gpu-price">$0.00</div>
+            <div class="step-actions">
+              <button class="btn-step-action btn-step-select" onclick="openBuilderSelection('Tarjetas de Video')">Seleccionar</button>
+              <button class="btn-step-action btn-step-remove" onclick="removeBuilderItem('Tarjetas de Video')" style="display: none;">Quitar</button>
+            </div>
+          </div>
+
+          <!-- RAM Step -->
+          <div class="builder-step" id="step-ram" data-category="Memoria RAM">
+            <div class="step-num">4</div>
+            <div class="step-info">
+              <div class="step-title">Memoria RAM</div>
+              <div class="step-selected-item empty" id="selected-ram-name">Sin seleccionar</div>
+            </div>
+            <div class="step-price" id="selected-ram-price">$0.00</div>
+            <div class="step-actions">
+              <button class="btn-step-action btn-step-select" onclick="openBuilderSelection('Memoria RAM')">Seleccionar</button>
+              <button class="btn-step-action btn-step-remove" onclick="removeBuilderItem('Memoria RAM')" style="display: none;">Quitar</button>
+            </div>
+          </div>
+
+          <!-- Storage Step -->
+          <div class="builder-step" id="step-storage" data-category="Almacenamiento">
+            <div class="step-num">5</div>
+            <div class="step-info">
+              <div class="step-title">Almacenamiento (SSD / HDD)</div>
+              <div class="step-selected-item empty" id="selected-storage-name">Sin seleccionar</div>
+            </div>
+            <div class="step-price" id="selected-storage-price">$0.00</div>
+            <div class="step-actions">
+              <button class="btn-step-action btn-step-select" onclick="openBuilderSelection('Almacenamiento')">Seleccionar</button>
+              <button class="btn-step-action btn-step-remove" onclick="removeBuilderItem('Almacenamiento')" style="display: none;">Quitar</button>
+            </div>
+          </div>
+
+          <!-- Power Supply Step -->
+          <div class="builder-step" id="step-psu" data-category="Fuentes de Poder">
+            <div class="step-num">6</div>
+            <div class="step-info">
+              <div class="step-title">Fuente de Poder (PSU)</div>
+              <div class="step-selected-item empty" id="selected-psu-name">Sin seleccionar</div>
+            </div>
+            <div class="step-price" id="selected-psu-price">$0.00</div>
+            <div class="step-actions">
+              <button class="btn-step-action btn-step-select" onclick="openBuilderSelection('Fuentes de Poder')">Seleccionar</button>
+              <button class="btn-step-action btn-step-remove" onclick="removeBuilderItem('Fuentes de Poder')" style="display: none;">Quitar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar Summary -->
+        <div class="builder-summary glass-panel">
+          <h3>Resumen del Setup</h3>
+          
+          <div class="summary-details">
+            <div class="summary-row">
+              <span>Componentes:</span>
+              <span id="builder-selected-count">0 / 6</span>
+            </div>
+            <div class="summary-row">
+              <span>Consumo Estimado:</span>
+              <span id="builder-total-watts">0 W</span>
+            </div>
+            
+            <!-- Dynamic Compatibility Box -->
+            <div class="compatibility-status ok" id="compatibility-box">
+              <div class="status-icon"><i class="fas fa-check-circle"></i></div>
+              <div class="status-text">
+                <h4 id="compatibility-title">Ensamble Limpio</h4>
+                <p id="compatibility-desc">Empieza a seleccionar tus componentes para verificar compatibilidad técnica en tiempo real.</p>
+              </div>
+            </div>
+
+            <div class="summary-row total">
+              <span>Costo Total:</span>
+              <span class="price-val" id="builder-total-price">$0.00</span>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" id="btn-add-build-to-cart" style="width: 100%; margin-top: 10px;" disabled>
+            <i class="fas fa-cart-plus"></i> Añadir Todo al Carrito
+          </button>
+          
+          <button class="btn btn-secondary" id="btn-reset-build" style="width: 100%;">
+            <i class="fas fa-redo"></i> Limpiar Ensamble
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- PRODUCTS CATALOG SECTION --- -->
+    <section class="container catalog-section" id="catalog">
+      <div class="section-header">
+        <h2>Catálogo de Componentes</h2>
+        <p>Filtrado de alta precisión. Encuentra el hardware ideal con especificaciones técnicas rigurosas y precios competitivos.</p>
+      </div>
+
+      <div class="catalog-layout">
+        <!-- Left Sidebar Filters -->
+        <aside class="catalog-sidebar glass-panel">
+          <!-- Categories Filter -->
+          <div>
+            <div class="filter-group-title">
+              Categorías
+              <span style="font-size: 0.8rem; color: var(--text-dim); cursor: pointer;" id="clear-categories-btn">Limpiar</span>
+            </div>
+            <div class="filter-list" id="category-filters-container">
+              <!-- Rendered dynamically in JS -->
+            </div>
+          </div>
+
+          <!-- Price Range Filter -->
+          <div>
+            <div class="filter-group-title">Rango de Precios</div>
+            <div class="price-slider-container">
+              <div class="price-inputs">
+                <div class="price-box" id="price-min-box">$0</div>
+                <span style="color: var(--text-dim)">-</span>
+                <div class="price-box" id="price-max-box">$3,000</div>
+              </div>
+              <div class="slider-track-wrap">
+                <input type="range" min="0" max="3000" value="0" class="slider-input" id="price-min-input" aria-label="Precio Mínimo">
+                <input type="range" min="0" max="3000" value="3000" class="slider-input" id="price-max-input" aria-label="Precio Máximo">
+              </div>
+            </div>
+          </div>
+
+          <!-- Brand Filter -->
+          <div>
+            <div class="filter-group-title">Marcas</div>
+            <div class="filter-list" id="brand-filters-container">
+              <!-- Rendered dynamically in JS -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right Side Products Catalog -->
+        <div>
+          <!-- Catalog Header controls -->
+          <div class="catalog-content-header">
+            <div class="results-count" id="results-counter">Mostrando 0 productos</div>
+            <div style="display: flex; gap: 16px; align-items: center;">
+              <label for="sort-select" style="font-size: 0.9rem; color: var(--text-muted)">Ordenar por:</label>
+              <select class="sort-select" id="sort-select">
+                <option value="featured">Destacados</option>
+                <option value="price-asc">Precio: Menor a Mayor</option>
+                <option value="price-desc">Precio: Mayor a Menor</option>
+                <option value="rating">Mejor Valorados</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Products Grid -->
+          <div class="products-grid" id="products-grid">
+            <!-- Rendered dynamically in JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- ABOUT US / INFO SECTION --- -->
+    <section class="container" id="about" style="padding: 80px 0; border-top: 1px solid var(--border-glass);">
+      <div class="glass-panel" style="padding: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+        <div>
+          <span class="badge badge-purple" style="margin-bottom: 16px;">Soporte de Expertos</span>
+          <h2 style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; margin-bottom: 20px;">¿Por qué elegir Nexus Tech?</h2>
+          <p style="color: var(--text-muted); margin-bottom: 24px;">En Nexus Tech no solo vendemos piezas; somos un equipo apasionado de ingenieros y armadores. Cada componente en nuestro stock es seleccionado por su durabilidad, rendimiento y potencial de overclocking.</p>
+          <div style="display: flex; flex-direction: column; gap: 16px;">
+            <div style="display: flex; gap: 16px; align-items: flex-start;">
+              <span style="color: var(--accent-cyan); font-size: 1.25rem;"><i class="fas fa-shield-alt"></i></span>
+              <div>
+                <h4 style="font-family: var(--font-display); font-weight: 600;">Garantía extendida de 3 años</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Tranquilidad completa en todas tus compras con soporte directo del fabricante tramitado por nosotros.</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 16px; align-items: flex-start;">
+              <span style="color: var(--accent-cyan); font-size: 1.25rem;"><i class="fas fa-truck-loading"></i></span>
+              <div>
+                <h4 style="font-family: var(--font-display); font-weight: 600;">Embalaje Anti-Estático Blindado</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Tus componentes viajan 100% seguros en cajas especiales diseñadas para mitigar impactos y corrientes estáticas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="display: flex; justify-content: center;">
+          <!-- SVG illustration of a cooling fan / tech element -->
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width: 70%; max-width: 280px; filter: drop-shadow(0 0 25px rgba(171,32,253,0.3));">
+            <circle cx="100" cy="100" r="90" fill="none" stroke="var(--accent-purple)" stroke-dasharray="10 5" stroke-width="2"/>
+            <circle cx="100" cy="100" r="75" fill="none" stroke="var(--accent-cyan)" stroke-width="1"/>
+            <circle cx="100" cy="100" r="60" fill="var(--bg-card)"/>
+            <!-- Rotating blades group -->
+            <g transform="translate(100, 100)">
+              <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite" additive="sum"/>
+              <path d="M-10,-55 L10,-55 L15,0 L-15,0 Z" fill="url(#cyan-grad)" opacity="0.8"/>
+              <path d="M-10,55 L10,55 L15,0 L-15,0 Z" fill="url(#cyan-grad)" opacity="0.8"/>
+              <path d="M-55,-10 L-55,10 L0,15 L0,-15 Z" fill="url(#cyan-grad)" opacity="0.8"/>
+              <path d="M55,-10 L55,10 L0,15 L0,-15 Z" fill="url(#cyan-grad)" opacity="0.8"/>
+            </g>
+            <circle cx="100" cy="100" r="16" fill="#080710" stroke="var(--accent-purple)" stroke-width="3"/>
+            <circle cx="100" cy="100" r="6" fill="var(--accent-cyan)"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <i class="fas fa-microchip gradient-text-cyan"></i>
+          <span>NEXUS<span class="gradient-text-purple">TECH</span></span>
+        </a>
+        <p>Diseño y rendimiento sin compromisos. Equipamos a los campeones del mañana.</p>
+        <div class="social-links">
+          <a href="#" class="btn-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="btn-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="btn-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="btn-icon" aria-label="Discord"><i class="fab fa-discord"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="#catalog">Procesadores</a></li>
+          <li><a href="#catalog">Tarjetas de Video</a></li>
+          <li><a href="#catalog">Tarjetas Madre</a></li>
+          <li><a href="#catalog">Memoria RAM</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#pc-builder">Asistente PC Builder</a></li>
+          <li><a href="#catalog">Armado a Medida</a></li>
+          <li><a href="#about">Servicio Técnico</a></li>
+          <li><a href="#about">Garantías</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Compañía</h4>
+        <ul>
+          <li><a href="#about">Quiénes Somos</a></li>
+          <li><a href="#about">Contacto</a></li>
+          <li><a href="#about">Sucursales</a></li>
+          <li><a href="#about">Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Nexus Tech S.A. Todos los derechos reservados.</p>
+      <div class="footer-legal">
+        <a href="#">Términos y Condiciones</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Políticas de Envío</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- SHOPPING CART DRAWER --- -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-content">
+      <div class="cart-header">
+        <h3>Tu Carrito</h3>
+        <button class="btn-icon" id="cart-close-btn" aria-label="Cerrar Carrito">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <!-- Cart list -->
+      <div class="cart-items" id="cart-items-container">
+        <!-- Rendered dynamically in JS -->
+      </div>
+
+      <!-- Cart footer summary -->
+      <div class="cart-footer">
+        <div class="cart-totals">
+          <div class="cart-total-row">
+            <span>Subtotal:</span>
+            <span id="cart-subtotal">$0.00</span>
+          </div>
+          <div class="cart-total-row">
+            <span>Envío (Express):</span>
+            <span id="cart-shipping">$0.00</span>
+          </div>
+          <div class="cart-total-row">
+            <span>Impuestos (IVA 16%):</span>
+            <span id="cart-tax">$0.00</span>
+          </div>
+          <div class="cart-total-row grand-total">
+            <span>Total Final:</span>
+            <span id="cart-total">$0.00</span>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" id="cart-checkout-btn" style="width: 100%;">
+          <i class="fas fa-credit-card"></i> Proceder al Pago
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- --- PRODUCT DETAIL MODAL --- -->
+  <div class="modal" id="product-modal">
+    <div class="modal-content glass-panel">
+      <button class="btn-icon modal-close" id="modal-close-btn" aria-label="Cerrar Detalles">
+        <i class="fas fa-times"></i>
+      </button>
+      
+      <div class="modal-grid" id="modal-content-grid">
+        <!-- Rendered dynamically in JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- --- PC BUILDER SELECTION OVERLAY SCREEN --- -->
+  <div class="builder-selection-overlay" id="builder-selection-overlay">
+    <div class="overlay-container glass-panel">
+      <div class="overlay-header">
+        <h3 id="overlay-title">Selecciona un Componente</h3>
+        <button class="btn-icon" onclick="closeBuilderSelection()" aria-label="Cerrar Selección">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="overlay-list" id="overlay-list-container">
+        <!-- Rendered dynamically in JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Javascript -->
+  <script src="app.js"></script>
+</body>
+</html>
